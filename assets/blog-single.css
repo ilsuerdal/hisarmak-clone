@@ -1,0 +1,306 @@
+/* Blog single — article + sticky lead form */
+
+body.blog-single .blog-single-header {
+	background: #ffffff !important;
+	padding-top: 110px !important;
+	padding-bottom: 20px !important;
+	border-bottom: 1px solid rgba(12, 58, 92, 0.1);
+}
+
+body.blog-single .blog-single-header .page-header_wrapper,
+body.blog-single .blog-single-header .page-header_content {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+	text-align: left !important;
+}
+
+body.blog-single .blog-breadcrumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 14px;
+	font-family: Poppins, sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	color: #6b7a88;
+}
+
+body.blog-single .blog-breadcrumbs a {
+	color: #0c3a5c;
+	text-decoration: none;
+}
+
+body.blog-single .blog-breadcrumbs a:hover {
+	color: #d30000;
+}
+
+body.blog-single .blog-single-header .page-header_title {
+	margin: 0;
+	padding-left: 0;
+	font-family: Poppins, sans-serif !important;
+	font-size: clamp(28px, 3.4vw, 40px) !important;
+	line-height: 1.15 !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.03em !important;
+	color: #0c3a5c !important;
+}
+
+body.blog-single .blog-single-header .page-header_title::before {
+	display: none;
+}
+
+body.blog-single .blog-single-main {
+	padding: 36px 0 80px;
+	background: #f7f9fb;
+}
+
+body.blog-single .blog-single-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 320px;
+	gap: 36px;
+	align-items: start;
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+body.blog-single .blog-single-article {
+	background: #ffffff;
+	border: 1px solid rgba(12, 58, 92, 0.1);
+	overflow: hidden;
+}
+
+body.blog-single .blog-single-hero {
+	margin: 0;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	background: #0c3a5c;
+}
+
+body.blog-single .blog-single-hero img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+body.blog-single .blog-single-body {
+	padding: 32px 36px 20px;
+	font-family: Poppins, sans-serif;
+	font-size: 16.5px;
+	line-height: 1.7;
+	color: #3a3a3a;
+}
+
+body.blog-single .blog-single-body h2,
+body.blog-single .blog-single-body h3 {
+	margin: 1.6em 0 0.55em;
+	font-family: Poppins, sans-serif;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #0c3a5c;
+	line-height: 1.25;
+}
+
+body.blog-single .blog-single-body h2 {
+	font-size: 1.35em;
+}
+
+body.blog-single .blog-single-body h3 {
+	font-size: 1.15em;
+}
+
+body.blog-single .blog-single-body p {
+	margin: 0 0 1em;
+}
+
+body.blog-single .blog-single-body ol,
+body.blog-single .blog-single-body ul {
+	margin: 0 0 1.2em;
+	padding-left: 1.2em;
+}
+
+body.blog-single .blog-single-body li {
+	margin-bottom: 0.55em;
+}
+
+body.blog-single .blog-single-back {
+	margin: 0;
+	padding: 8px 36px 28px;
+	font-family: Poppins, sans-serif;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+body.blog-single .blog-single-back a {
+	color: #0c3a5c;
+	text-decoration: none;
+}
+
+body.blog-single .blog-single-back a:hover {
+	color: #d30000;
+}
+
+/* Sticky lead form — right rail */
+body.blog-single .blog-single-aside {
+	position: sticky;
+	top: 96px;
+}
+
+body.blog-single .blog-lead-form {
+	background: #0c3a5c;
+	color: #ffffff;
+	padding: 28px 24px 24px;
+}
+
+body.blog-single .blog-lead-form__eyebrow {
+	margin: 0 0 8px;
+	font-family: Poppins, sans-serif;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #ffb4b4;
+}
+
+body.blog-single .blog-lead-form__title {
+	margin: 0 0 8px;
+	font-family: Poppins, sans-serif;
+	font-size: 22px;
+	line-height: 1.25;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: #ffffff;
+}
+
+body.blog-single .blog-lead-form__desc {
+	margin: 0 0 20px;
+	font-family: Poppins, sans-serif;
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: rgba(255, 255, 255, 0.72);
+}
+
+body.blog-single .blog-lead-form__form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+body.blog-single .blog-lead-form__field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	font-family: Poppins, sans-serif;
+	font-size: 12px;
+	font-weight: 600;
+	color: rgba(255, 255, 255, 0.85);
+}
+
+body.blog-single .blog-lead-form__field em {
+	font-style: normal;
+	font-weight: 400;
+	opacity: 0.65;
+}
+
+body.blog-single .blog-lead-form__field input {
+	width: 100%;
+	height: 44px;
+	padding: 0 12px;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	border-radius: 0;
+	background: rgba(255, 255, 255, 0.08);
+	color: #ffffff;
+	font-family: Poppins, sans-serif;
+	font-size: 14px;
+	outline: none;
+	transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+body.blog-single .blog-lead-form__field input::placeholder {
+	color: rgba(255, 255, 255, 0.45);
+}
+
+body.blog-single .blog-lead-form__field input:focus {
+	border-color: rgba(255, 255, 255, 0.55);
+	background: rgba(255, 255, 255, 0.12);
+}
+
+body.blog-single .blog-lead-form__submit {
+	margin-top: 4px;
+	height: 46px;
+	border: 0;
+	background: #d30000;
+	color: #ffffff;
+	font-family: Poppins, sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+body.blog-single .blog-lead-form__submit:hover {
+	background: #b00000;
+}
+
+body.blog-single .blog-lead-form__note {
+	margin: 4px 0 0;
+	font-family: Poppins, sans-serif;
+	font-size: 12.5px;
+	color: rgba(255, 255, 255, 0.65);
+	text-align: center;
+}
+
+body.blog-single .blog-lead-form__note a {
+	color: #ffffff;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+body.blog-single .blog-lead-form__note a:hover {
+	color: #ffb4b4;
+}
+
+@media (max-width: 960px) {
+	body.blog-single .blog-single-layout {
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	body.blog-single .blog-single-aside {
+		position: static;
+		order: 2;
+	}
+
+	body.blog-single .blog-single-article {
+		order: 1;
+	}
+
+	body.blog-single .blog-single-body {
+		padding: 24px 20px 12px;
+	}
+
+	body.blog-single .blog-single-back {
+		padding: 4px 20px 22px;
+	}
+}
+
+@media (max-width: 560px) {
+	body.blog-single .blog-single-header {
+		padding-top: 88px !important;
+	}
+
+	body.blog-single .blog-single-header .page-header_content,
+	body.blog-single .blog-single-layout {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	body.blog-single .blog-single-hero {
+		aspect-ratio: 4 / 3;
+	}
+}
