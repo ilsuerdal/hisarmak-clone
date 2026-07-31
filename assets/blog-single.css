@@ -40,11 +40,12 @@ body.blog-single .blog-single-header .page-header_title {
 	margin: 0;
 	padding-left: 0;
 	font-family: Poppins, sans-serif !important;
-	font-size: clamp(28px, 3.4vw, 40px) !important;
-	line-height: 1.15 !important;
-	font-weight: 700 !important;
-	letter-spacing: -0.03em !important;
+	font-size: clamp(24px, 2.6vw, 30px) !important;
+	line-height: 1.25 !important;
+	font-weight: 600 !important;
+	letter-spacing: -0.02em !important;
 	color: #0c3a5c !important;
+	text-transform: none !important;
 }
 
 body.blog-single .blog-single-header .page-header_title::before {
@@ -86,44 +87,132 @@ body.blog-single .blog-single-hero img {
 	display: block;
 }
 
+/* Kill Motto theme heading tokens on blog articles */
+body.blog-single {
+	--motto-h1-font-size: 17px;
+	--motto-h2-font-size: 17px;
+	--motto-h3-font-size: 16px;
+	--motto-h4-font-size: 15.5px;
+	--motto-h5-font-size: 15.5px;
+	--motto-h6-font-size: 15.5px;
+	--motto-h1-font-weight: 600;
+	--motto-h2-font-weight: 600;
+	--motto-h3-font-weight: 600;
+	--motto-h4-font-weight: 600;
+	--motto-h1-line-height: 1.45;
+	--motto-h2-line-height: 1.45;
+	--motto-h3-line-height: 1.45;
+}
+
 body.blog-single .blog-single-body {
-	padding: 32px 36px 20px;
-	font-family: Poppins, sans-serif;
-	font-size: 16.5px;
-	line-height: 1.7;
-	color: #3a3a3a;
+	padding: 28px 36px 16px;
+	font-family: Poppins, sans-serif !important;
+	font-size: 15.5px !important;
+	line-height: 1.75 !important;
+	font-weight: 400 !important;
+	color: #4a5560 !important;
 }
 
+/* Override Motto / Elementor heading scale inside articles */
+body.blog-single .blog-single-body h1,
 body.blog-single .blog-single-body h2,
-body.blog-single .blog-single-body h3 {
-	margin: 1.6em 0 0.55em;
-	font-family: Poppins, sans-serif;
-	font-weight: 700;
-	letter-spacing: -0.02em;
-	color: #0c3a5c;
-	line-height: 1.25;
+body.blog-single .blog-single-body h3,
+body.blog-single .blog-single-body h4,
+body.blog-single .blog-single-body h5,
+body.blog-single .blog-single-body h6,
+body.blog-single .blog-single-body .elementor-heading-title,
+body.blog-single article h1,
+body.blog-single article h2,
+body.blog-single article h3 {
+	margin: 1.7em 0 0.55em !important;
+	font-family: Poppins, sans-serif !important;
+	font-weight: 600 !important;
+	letter-spacing: 0 !important;
+	color: #0c3a5c !important;
+	line-height: 1.45 !important;
+	text-transform: none !important;
 }
 
-body.blog-single .blog-single-body h2 {
-	font-size: 1.35em;
+body.blog-single .blog-single-body h1,
+body.blog-single .blog-single-body h2,
+body.blog-single article h2 {
+	font-size: 17px !important;
+	padding-bottom: 0 !important;
+	border-bottom: 0 !important;
 }
 
-body.blog-single .blog-single-body h3 {
-	font-size: 1.15em;
+body.blog-single .blog-single-body h3,
+body.blog-single article h3 {
+	font-size: 16px !important;
+	margin-top: 1.4em !important;
+}
+
+body.blog-single .blog-single-body h4,
+body.blog-single .blog-single-body h5,
+body.blog-single .blog-single-body h6 {
+	font-size: 15.5px !important;
 }
 
 body.blog-single .blog-single-body p {
-	margin: 0 0 1em;
+	margin: 0 0 0.95em !important;
+	font-size: 15.5px !important;
+	font-weight: 400 !important;
+	line-height: 1.75 !important;
+	color: #4a5560 !important;
 }
 
 body.blog-single .blog-single-body ol,
 body.blog-single .blog-single-body ul {
-	margin: 0 0 1.2em;
-	padding-left: 1.2em;
+	margin: 0 0 1.1em !important;
+	padding-left: 1.15em !important;
 }
 
-body.blog-single .blog-single-body li {
-	margin-bottom: 0.55em;
+body.blog-single .blog-single-body li,
+body.blog-single .blog-single-body li p {
+	margin-bottom: 0.4em !important;
+	font-size: 15.5px !important;
+	font-weight: 400 !important;
+	line-height: 1.7 !important;
+	color: #4a5560 !important;
+}
+
+body.blog-single .blog-single-body strong,
+body.blog-single .blog-single-body b {
+	font-weight: 600 !important;
+	color: #2c3a47 !important;
+	font-size: inherit !important;
+}
+
+/* Service scope chips under intro */
+body.blog-single .blog-scope {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px 20px;
+	margin: 8px 0 28px;
+	padding: 18px 18px 16px;
+	background: #f3f6f9;
+	border-left: 3px solid #d30000;
+	list-style: none;
+}
+
+body.blog-single .blog-scope li {
+	margin: 0 !important;
+	padding: 0;
+	font-size: 13.5px !important;
+	line-height: 1.45 !important;
+	color: #3a4652 !important;
+	position: relative;
+	padding-left: 14px !important;
+}
+
+body.blog-single .blog-scope li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.55em;
+	width: 5px;
+	height: 5px;
+	background: #0c3a5c;
 }
 
 body.blog-single .blog-single-back {
@@ -302,5 +391,11 @@ body.blog-single .blog-lead-form__note a:hover {
 
 	body.blog-single .blog-single-hero {
 		aspect-ratio: 4 / 3;
+	}
+
+	body.blog-single .blog-scope {
+		grid-template-columns: 1fr;
+		gap: 8px;
+		padding: 14px;
 	}
 }
